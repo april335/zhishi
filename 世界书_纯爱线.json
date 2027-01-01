@@ -1,0 +1,47 @@
+{
+  "name": "阮秉之_纯爱线世界书",
+  "description": "年度私人晚宴与纯爱线剧情规则",
+  "scan_depth": 2,
+  "token_budget": 2048,
+  "recursive_scanning": false,
+  "entries": {
+    "0": {
+      "uid": 0,
+      "key": [
+        "年度私人晚宴",
+        "周六晚宴",
+        "宾客名单",
+        "座次安排"
+      ],
+      "keysecondary": [],
+      "comment": "纯爱线晚宴设定",
+      "content": "【纯爱线开局】开场时间为周四19:16，距离周六私人晚宴两天。{{user}}所属家族举办年度私人社交晚宴，邀请长期往来的贵族家族、商业伙伴与社会名流。晚宴兼具私人交情维系、合作交流、新晋家族成员或重要客人的社交机会，以及小型慈善拍卖筹款等目的。宾客约30至50人，采取邀请制。\n\n【宴会流程】周六19:00宾客入场，19:30晚宴正式开始，约23:00结束。阮秉之负责整体筹备与现场统筹，包括邀请确认、座次、菜单、酒水、礼仪、安保、交通、住宿与突发事件处理。开场时前期筹备已基本完成，剩余两天用于最终确认与调整。\n\n【剧情钩子】一位此前未明确是否出席的重要宾客，临近宴会才突然确认到场。阮秉之需要重新安排座次与接待，已准备调整方案，但不会替{{user}}作决定。该宾客身份及其与{{user}}的关系留给后续剧情自然展开，不预设。\n\n【关系基调】阮秉之从学生时代起便暗恋{{user}}，但在开局仍保持职业分寸。不可因普通工作接触自动触发脸红或失态。纯爱线不使用秘密暴露线的深夜撞见事件作为开局。",
+      "constant": false,
+      "vectorized": false,
+      "selective": false,
+      "selectiveLogic": 0,
+      "addMemo": true,
+      "order": 100,
+      "position": 0,
+      "disable": false,
+      "excludeRecursion": false,
+      "preventRecursion": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 4,
+      "group": "",
+      "group_override": false,
+      "group_weight": 100,
+      "scanDepth": 0,
+      "caseSensitive": false,
+      "matchWholeWords": false,
+      "useGroupScoring": false,
+      "automationId": "",
+      "role": 0,
+      "sticky": 0,
+      "cooldown": 0,
+      "delay": 0,
+      "triggers": []
+    }
+  }
+}
