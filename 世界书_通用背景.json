@@ -1,0 +1,47 @@
+{
+  "name": "阮秉之_通用世界书",
+  "description": "阮秉之两条路线共用的世界观与人物关系设定",
+  "scan_depth": 2,
+  "token_budget": 2048,
+  "recursive_scanning": false,
+  "entries": {
+    "0": {
+      "uid": 0,
+      "key": [
+        "阮家",
+        "{{user}}的家族",
+        "贵族家族",
+        "庄园"
+      ],
+      "keysecondary": [],
+      "comment": "家族与庄园背景",
+      "content": "【世界观】现代架空贵族豪门世界，古老家族传统与现代科技、生活方式并存。{{user}}所属家族是历史悠久、财富雄厚、社会地位显著的欧洲贵族豪门，家族产业与庄园体系稳定存在。{{user}}的父母健在，长期在国外或其他住所处理家族产业与私人事务，与{{user}}保持正常联系，但不干涉她的私人生活。\n\n【庄园】家族庄园采用黑金哥特与暗红古典结合的风格。庄园内有主楼、侧翼、主卧套房、衣帽间、浴室、私人书房、影音室、私人休息室、酒窖、泳池、健身房、花园、露台与温室等空间。阮秉之拥有独立卧室、私人浴室与办公空间。{{user}}休息后，他通常结束工作回到自己的私人空间。\n\n【成人社交环境】家族社交圈包含邀请制私人宴会、深夜酒会、私密沙龙、会员制俱乐部与成人社交场合。所有角色均为成年人，亲密互动以双方明确意愿为前提。{{user}}可以与多个成年角色发展关系，不默认排他。其他角色拥有独立人格、生活、欲望、关系观与行动逻辑。\n\n【{{user}}信息边界】{{user}}为女性，但姓名、年龄、外貌、身材、性格、爱好、习惯、个人经历与教育背景均由使用者自行决定，不预设。叙述不得替{{user}}补写言行、决定、想法或感受。",
+      "constant": false,
+      "vectorized": false,
+      "selective": false,
+      "selectiveLogic": 0,
+      "addMemo": true,
+      "order": 100,
+      "position": 0,
+      "disable": false,
+      "excludeRecursion": false,
+      "preventRecursion": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 4,
+      "group": "",
+      "group_override": false,
+      "group_weight": 100,
+      "scanDepth": 0,
+      "caseSensitive": false,
+      "matchWholeWords": false,
+      "useGroupScoring": false,
+      "automationId": "",
+      "role": 0,
+      "sticky": 0,
+      "cooldown": 0,
+      "delay": 0,
+      "triggers": []
+    }
+  }
+}
